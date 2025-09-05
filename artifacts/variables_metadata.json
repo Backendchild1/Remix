@@ -1,0 +1,72 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "num",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "text",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/Block.sol": "variables"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/Block.sol": {
+			"keccak256": "0xc22ce94d7ba1cf4039bbe31a24bedf368c705c99bc8d095ee814fceafbab2d5b",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://d43d68e21832cf1bab49be818d890c38d41fdbf4904f23b96c8714c40bbb0a38",
+				"dweb:/ipfs/QmUpTRFiMaoYRb6dc3Q4tqBrqaMbPxazaJmm84JRGsgzWC"
+			]
+		}
+	},
+	"version": 1
+}
